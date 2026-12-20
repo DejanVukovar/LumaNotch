@@ -20,9 +20,9 @@
 
 ## Download
 
-Get **LumaNotch-1.0.0.dmg** from [Releases](https://github.com/DejanVukovar/LumaNotch/releases).
+Get the latest **LumaNotch .dmg** from [Releases](https://github.com/DejanVukovar/LumaNotch/releases/latest). Installed copies update themselves.
 
-Requires macOS 14 Sonoma or later. Works best on a MacBook with a notch; on other Macs it shows a floating island.
+Requires macOS 14 Sonoma or later. On a MacBook with a notch it forms around the notch; on a Mac mini, iMac, external monitor or older MacBook it shows a black island at the top centre of the screen, like the Dynamic Island on iPhone. Each screen picks by itself.
 
 ## Install
 
